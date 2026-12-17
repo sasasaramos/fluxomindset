@@ -435,7 +435,7 @@
     <div class="step-inner center">
       <div class="stat-box" style="text-align:center; margin-bottom:1.3rem">
         <span class="lbl">Resultado médio dos usuários ativos</span>
-        <span class="stat" id="stat3" data-count="143" data-suffix=" dias de streak">0 dias de streak</span>
+        <span class="stat" id="stat3" data-count="143" data-suffix=" dias de streak">143 dias de streak</span>
         <span class="trend">▲ 96,67% de eficácia</span>
       </div>
       <h2 style="font-size:clamp(1.4rem,4.5vw,2rem)">Pessoas comuns estão colocando planejamento, metas e hábitos no automático em até 7 dias.</h2>
@@ -515,14 +515,14 @@
       <p class="sub">Este é o gráfico de evolução média de quem organiza a rotina com o nosso sistema inteligente.</p>
 
       <div class="stat-row2">
-        <div class="stat-box"><span class="lbl">Pessoas usando</span><span class="stat" id="stat6a" data-count="4786" data-decimals="0">0</span><span class="trend">▲ streak médio de 143 dias</span></div>
-        <div class="stat-box"><span class="lbl">Consistência média</span><span class="stat" id="stat6b" data-count="96.67" data-decimals="2" data-suffix="%">0%</span><span class="trend">▲ de eficácia</span></div>
+        <div class="stat-box"><span class="lbl">Pessoas usando</span><span class="stat" id="stat6a" data-count="4786" data-decimals="0">4.786</span><span class="trend">▲ streak médio de 143 dias</span></div>
+        <div class="stat-box"><span class="lbl">Consistência média</span><span class="stat" id="stat6b" data-count="96.67" data-decimals="2" data-suffix="%">96,67%</span><span class="trend">▲ de eficácia</span></div>
       </div>
 
       <div class="result-card">
         <span class="lbl">Índice de desenvolvimento</span>
         <span class="sub">dos usuários ativos nas últimas semanas foi de</span>
-        <span class="big" id="chart-big">0%</span>
+        <span class="big" id="chart-big">97,89%</span>
         <div class="chart-wrap" id="chart-wrap">
           <span class="chart-tooltip">+62%</span>
           <svg viewBox="0 0 400 160" preserveAspectRatio="none">
@@ -946,6 +946,7 @@
       else el.textContent = fmt(target) + suffix;
     }
     requestAnimationFrame(frame);
+    setTimeout(function(){ el.textContent = fmt(target) + suffix; }, dur+300);
   }
 
   function runStep3Stats(){
@@ -976,6 +977,7 @@
       else bigEl.textContent = '97,89%';
     }
     requestAnimationFrame(frame);
+    setTimeout(function(){ bigEl.textContent = '97,89%'; }, dur+300);
   }
 
   /* ETAPA 8: flip do cupom + confete */
